@@ -1,0 +1,23 @@
+# Self-Pruning Neural Network Dependencies
+# Tredence Analytics - AI Engineering Internship Case Study
+
+# Core deep learning framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Numerical computing
+numpy>=1.24.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Optional: For better progress bars and logging
+# tqdm>=4.65.0
+
+# Optional: For tensorboard logging
+# tensorboard>=2.13.0
+
+# Development dependencies (optional)
+# pytest>=7.3.0
+# black>=23.3.0
+# flake8>=6.0.0
